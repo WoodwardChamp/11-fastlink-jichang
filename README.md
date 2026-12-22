@@ -121,3 +121,13 @@
 FastLink · FastLink机场 · FastLink套餐 · FastLink价格 · FastLink注册 · FastLink入口 · FastLink月付 · FastLink年付 · 机场推荐2026 · 机场套餐对比 · 机场购买指南 · 代理订阅选择 · 机场流量选择 · 机场客户端 · 机场使用限制
 
 </details>
+
+---
+
+## 同账号延伸阅读
+
+按预算、套餐规模和使用场景，可继续对照同账号的三份机场指南：
+
+- [秒连云](https://github.com/WoodwardChamp/miaolianyun-jichang)：查看秒连云套餐与使用边界。
+- [MESL](https://github.com/WoodwardChamp/46-mesl-jichang)：查看 MESL 套餐与线路选择。
+- [三毛机场 2.0](https://github.com/WoodwardChamp/sanmao-jichang)：查看三毛机场 2.0 轻量套餐选择。
